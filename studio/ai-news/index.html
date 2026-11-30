@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI news on air | Connor with Honor</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="On-air AI news slides for Connor's live show. Not for search.">
+<link rel="icon" href="/favicon-shield.svg" type="image/svg+xml">
+<!--
+  /studio/ai-news/ : on-air slide deck for Connor's AI news show. One story per slide, advanced by hand.
+  Drawn by TikTok LIVE Studio's Link source at 1080 x 1176, no mouse on it, camera above.
+  Hand control: Space, Enter, Right arrow, Page Down or a click = next. Left arrow or Page Up = previous.
+  Optional ?rotate=N (8 to 180 seconds per slide). OFF by default: his talk time per story varies.
+  ?slide=3 starts on slide 3. ?deck=NAME loads slides-NAME.json instead of slides.json.
+  A second copy open in the same browser follows along (BroadcastChannel).
+  On air the address never changes and there is no analytics tag, so nothing counts page views per slide.
+  Not for search: noindex, not in the sitemap, not linked from any page. Content comes from slides.json
+  (see scripts/radar-to-slides.mjs). Only slides marked OK after a fact check show without a red tag.
+-->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#07162b}
+body{font-family:Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;cursor:none}
+/* The stage is always 1080 x 1176 and is scaled to whatever window it is drawn in. */
+.stage{position:absolute;left:0;top:0;width:1080px;height:1176px;transform-origin:0 0;background:#0b1f3a;display:flex;flex-direction:column;overflow:hidden}
+.top{height:104px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;border-bottom:8px solid #e8a838}
+.tag{display:flex;align-items:center;gap:20px;font-size:40px;font-weight:900;letter-spacing:.08em;color:#e8a838}
+.tag small{font-size:30px;font-weight:700;letter-spacing:.02em;color:#b9c6da}
+.count{font-size:60px;font-weight:900;font-variant-numeric:tabular-nums}
+.bar{height:10px;background:#16335a}
+.bar i{display:block;height:100%;width:0;background:#e8a838;transition:width .25s}
+.main{flex:1;min-height:0;padding:34px 56px 0;display:flex;flex-direction:column;justify-content:center}
+.slide{display:none}
+.slide.on{display:block}
+h1{font-size:84px;line-height:1.04;font-weight:900;letter-spacing:-.02em}
+.stat{font-size:150px;line-height:1;font-weight:900;letter-spacing:-.03em;color:#e8a838;margin-top:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fact{font-size:42px;line-height:1.24;font-weight:600;color:#e9eef6;margin-top:22px}
+.src{display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:32px;font-weight:700;color:#9fb1cb;margin-top:18px}
+.chk{font-size:28px;font-weight:900;letter-spacing:.06em;padding:4px 14px;border-radius:10px;background:#d22f2f;color:#fff}
+.mean{margin-top:26px;border:6px solid #e8a838;border-radius:24px;padding:16px 28px 20px;background:#0f2a4d}
+.mean b{display:block;font-size:28px;letter-spacing:.14em;color:#e8a838;font-weight:900}
+.mean span{display:block;font-size:40px;line-height:1.22;font-weight:700;margin-top:4px}
+.next{height:84px;display:flex;align-items:center;padding:0 56px;font-size:34px;font-weight:700;color:#b9c6da;border-top:4px solid #16335a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.next span{overflow:hidden;text-overflow:ellipsis}
+.sample{position:absolute;left:0;right:0;top:104px;z-index:3;background:#d22f2f;color:#fff;text-align:center;font-size:30px;font-weight:900;letter-spacing:.08em;padding:6px 0}
+.msg{font-size:46px;line-height:1.25;font-weight:800;color:#ffd9d9}
+</style>
+</head>
+<body>
+<div class="stage" id="stage" data-stage>
+  <div class="top">
+    <div class="tag">AI NEWS <small id="deckdate"></small></div>
+    <div class="count" id="count" data-count></div>
+  </div>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="sample" id="sample" hidden>SAMPLE DECK, MADE-UP CONTENT, NOT NEWS</div>
+  <div class="main" id="main"></div>
+  <div class="next" id="next" data-next><span>Loading the deck</span></div>
+</div>
+<script src="deck-logic.js"></script>
+<script>
+(function () {
+  var D = window.AINewsDeck;
+  var qs = new URLSearchParams(location.search);
+  var rotate = D.parseRotate(qs.get('rotate'));
+  var stage = document.getElementById('stage');
+  var main = document.getElementById('main');
+  var deck = null, slides = [], i = 0, timer = null, chan = null;
+  try { chan = new BroadcastChannel('cwh-ai-news-deck'); } catch (e) {}
+
+  function fit() {
+    var s = Math.min(window.innerWidth / 1080, window.innerHeight / 1176);
+    stage.style.transform = 'scale(' + s + ')';
+  }
+  fit();
+  window.addEventListener('resize', fit);
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+
+  function build() {
+    main.textContent = '';
+    slides.forEach(function (s, n) {
+      var box = el('div', 'slide');
+      box.setAttribute('data-slide', String(n + 1));
+      box.appendChild(el('h1', '', s.headline));
+      if (s.stat) box.appendChild(el('div', 'stat', s.stat));
+      box.appendChild(el('p', 'fact', s.fact));
+      var src = el('div', 'src', 'Source: ' + s.source + ' · ' + s.date);
+      if (s.status !== 'OK') src.appendChild(el('span', 'chk', 'NOT CHECKED'));
+      box.appendChild(src);
+      var mean = el('div', 'mean');
+      mean.appendChild(el('b', '', 'FOR AGENTS'));
+      mean.appendChild(el('span', '', s.meaning));
+      box.appendChild(mean);
+      main.appendChild(box);
+    });
+  }
+
+  function show(n, quiet) {
+    if (!slides.length) return;
+    i = D.move(0, n, slides.length);
+    var boxes = main.querySelectorAll('.slide');
+    for (var k = 0; k < boxes.length; k++) boxes[k].className = k === i ? 'slide on' : 'slide';
+    document.getElementById('count').textContent = D.counterLabel(i, slides.length);
+    document.getElementById('fill').style.width = ((i + 1) / slides.length * 100) + '%';
+    document.getElementById('next').firstChild.textContent = D.nextUp(slides, i);
+    // The address is never rewritten. A change of address counts as a page view in analytics.
+    if (chan && !quiet) { try { chan.postMessage({ i: i }); } catch (e) {} }
+  }
+
+  // Off unless ?rotate=N. After the last slide the timer stops; it never wraps back to story 1.
+  function arm() {
+    clearTimeout(timer);
+    if (!rotate || i >= slides.length - 1) return;
+    timer = setTimeout(function () { step(1); }, rotate * 1000);
+  }
+  function step(d) { show(i + d); arm(); }
+
+  document.addEventListener('keydown', function (e) {
+    var a = D.keyAction(e);
+    if (a) { e.preventDefault(); step(a); }
+  });
+  document.addEventListener('click', function () { step(1); });
+  if (chan) chan.onmessage = function (e) {
+    var n = e && e.data && e.data.i;
+    if (typeof n === 'number' && n !== i) { show(n, true); arm(); }
+  };
+
+  fetch(D.deckFile(qs.get('deck')), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (json) {
+      deck = D.normalizeDeck(json);
+      slides = deck.slides;
+      if (!slides.length) throw new Error('no slides');
+      document.getElementById('deckdate').textContent = deck.date;
+      document.getElementById('sample').hidden = !deck.sample;
+      if (deck.problems.length && window.console) console.warn('ai-news deck problems', deck.problems);
+      build();
+      show(D.parseStart(qs.get('slide'), slides.length), true);
+      arm();
+    })
+    .catch(function (err) {
+      main.textContent = '';
+      main.appendChild(el('p', 'msg', 'The deck did not load (' + err.message + '). Reload the page.'));
+      document.getElementById('next').firstChild.textContent = '';
+    });
+})();
+</script>
+</body>
+</html>
