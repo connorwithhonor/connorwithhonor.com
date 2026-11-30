@@ -1,0 +1,54 @@
+{
+  "deck": {
+    "title": "AI News",
+    "date": "SAMPLE",
+    "sample": true,
+    "note": "Made-up sample so the layout can be checked. Not news. Real decks come from the ai-news-radar dossier, run through scripts/radar-to-slides.mjs and a fact check that marks each story OK."
+  },
+  "slides": [
+    {
+      "headline": "Sample story one, eight words at most",
+      "stat": "9 of 10",
+      "fact": "Made-up fact: nine of ten sample tools did the sample thing in a sample test.",
+      "source": "Sample Source",
+      "date": "Nov 1, 2026",
+      "meaning": "Made-up meaning: for an agent, this line says what to do about it.",
+      "status": "UNCHECKED"
+    },
+    {
+      "headline": "Sample story two names the biggest company",
+      "stat": "$1.5B",
+      "fact": "Made-up fact: a sample company said a sample number, and the sample source reported it.",
+      "source": "Sample Wire",
+      "date": "Nov 2, 2026",
+      "meaning": "Made-up meaning: the plain-English effect on an agent's week.",
+      "status": "UNCHECKED"
+    },
+    {
+      "headline": "Sample story three has no big number",
+      "fact": "Made-up fact: a slide may have no stat, and then the fact line carries the slide.",
+      "source": "Sample Daily",
+      "date": "Nov 3, 2026",
+      "meaning": "Made-up meaning: one line, no more than about 130 characters, so it reads fast on air.",
+      "status": "UNCHECKED"
+    },
+    {
+      "headline": "Sample story four uses every allowed word here",
+      "stat": "42%",
+      "fact": "Made-up fact at the longest length the page allows, so the longest slide can be checked on screen for fit and for spacing.",
+      "source": "Sample Journal of Longer Names",
+      "date": "Nov 4, 2026",
+      "meaning": "Made-up meaning at the longest length the page allows, so the longest slide can be checked for fit.",
+      "status": "UNCHECKED"
+    },
+    {
+      "headline": "Sample story five, last one in the sample",
+      "stat": "3 plans",
+      "fact": "Made-up fact: this is the last slide, so the next-up line changes to say so.",
+      "source": "Sample Source",
+      "date": "Nov 5, 2026",
+      "meaning": "Made-up meaning: close with the one action an agent can take today.",
+      "status": "UNCHECKED"
+    }
+  ]
+}
