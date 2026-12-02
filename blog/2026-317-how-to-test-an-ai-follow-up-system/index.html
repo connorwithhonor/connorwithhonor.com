@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Do You Test an AI Follow-Up System? | Connor with Honor</title>
+<meta name="description" content="Use a fictional inquiry to test the answer, the handoff, and the failure alert before connecting an AI workflow to customers.">
+<link rel="canonical" href="https://connorwithhonor.com/blog/2026-317-how-to-test-an-ai-follow-up-system/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Do You Test an AI Follow-Up System?">
+<meta property="og:description" content="Use a fictional inquiry to test the answer, the handoff, and the failure alert before connecting an AI workflow to customers.">
+<meta property="og:url" content="https://connorwithhonor.com/blog/2026-317-how-to-test-an-ai-follow-up-system/">
+<meta property="og:image" content="https://connorwithhonor.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon-shield.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/blog-editorial.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How Do You Test an AI Follow-Up System?", "description": "Use a fictional inquiry to test the answer, the handoff, and the failure alert before connecting an AI workflow to customers.", "author": {"@type": "Person", "name": "Connor T. MacIvor", "url": "https://connorwithhonor.com/"}, "datePublished": "2026-12-02", "mainEntityOfPage": "https://connorwithhonor.com/blog/2026-317-how-to-test-an-ai-follow-up-system/", "image": "https://connorwithhonor.com/og-image.png"}</script>
+<style>
+* {box-sizing:border-box} body {margin:0} header,footer {border-block-end:1px solid #35313a} footer {border-block-start:1px solid #35313a;border-block-end:0}
+.header-inner,article,footer p {max-width:760px;margin:auto;padding:1rem 1.3rem} .header-inner {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+a {color:#e8a838;text-underline-offset:.2em} a:focus-visible {outline:2px solid #e8a838;outline-offset:4px} article {padding-block:2.8rem 3rem;line-height:1.75}
+h1 {font-size:clamp(2.2rem,6vw,3.65rem);margin:.4rem 0 1rem} h2 {font-family:var(--font-display);font-size:clamp(1.45rem,4vw,2.15rem);line-height:1.25;margin:2.25rem 0 .6rem}
+.ep-date {color:#bdb6aa} .ep-badge {display:inline-block;padding:.3rem .7rem;font-size:.72rem} .tldr {padding:1rem 1.15rem}
+figure.video-embed {margin:1.6rem 0;background:var(--bg-card)} .video-embed iframe {display:block;width:100%;aspect-ratio:16/9;border:0} figcaption {padding:.75rem 1rem} li {margin:.4rem 0}
+</style>
+</head>
+<body>
+<header><div class="header-inner"><a class="nav-brand" href="/">Connor <span>with Honor</span></a><a href="/blog/">The Archive</a></div></header>
+<main><article>
+<span class="ep-badge">CWH-2026-317 · The Machine</span>
+<h1>How Do You Test an AI Follow-Up System?</h1>
+<p class="ep-date">By Connor T. MacIvor · <time datetime="2026-12-02">December 2, 2026</time></p>
+<p class="tldr"><strong>Short answer.</strong> A chatbot can answer a question in a conversation. A follow-up workflow assigns the next step, tracks whether it happened and gives someone a way to intervene when the system gets it wrong.</p>
+<p>If you’re looking at a system for your business, ask the vendor to show you an ordinary customer inquiry all the way through. An answer on the screen is only one part of what your team has to handle. You also need to see where the question came from, what the system used to answer it, and who can take the next step.</p>
+<figure class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/wYr20r0PrkY" title="How Do You Test an AI Follow-Up System?" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><figcaption><a href="https://www.youtube.com/watch?v=wYr20r0PrkY">Watch the full December 2 video</a></figcaption></figure>
+<h2>Follow a real request from arrival to handoff</h2>
+<p>Imagine an inquiry comes in at 2:30 a.m. A useful acknowledgment can tell the person the team got their question and when to expect a reply. On your side, the record should show what they asked and who is responsible for answering. In the morning, that person should be able to pick up the conversation with the original question and relevant source in view.</p>
+<p>Give a fictional inquiry to the system in a test environment. Try one simple question the public site answers, and another that asks for a detail the site leaves out. Check that the first gets a grounded answer and the second lands with a person who can resolve it. Then change the public detail and try both again.</p>
+<h2>Make the vendor show a failure</h2>
+<p>Ask the vendor to demonstrate a missing source, a failed send and a request that lands in the wrong queue. How long does it take for somebody to learn about each problem? Can they pause the next attempt, correct the record or assign it to the right person? Who verifies whether anyone actually followed up?</p>
+<p>Use a simple scorecard while you watch. Record the original request, the expected outcome, what the system did, and who could fix it. Beside a success, write how you know the action happened. Beside a failure, write what a person would have to do to find and correct it. If the system can show a failure and help you recover, you can make an informed decision about where to use it.</p>
+<h2>Ask what happens to your business data</h2>
+<p>Draw up a short list of what the system actually needs for the first job. Public opening hours and an event location are different from a customer’s file. Ask who can see the inputs, how long they are retained, what options are available to delete or export them, and which written terms apply to your plan. Start with fictional examples while you are learning how the system behaves.</p>
+<p>Running a model locally can change which data leaves your hardware. It still leaves you responsible for access, updates, recovery and the external tools you connect. Walk through one example with the controls you actually plan to use and check what the system can read, change and send.</p>
+<h2>Keep a person in the loop when the decision needs one</h2>
+<p>Choose an owner you can name. Give them the source, a way to stop or correct the action, and a way to see the next request when it comes in. Give that person a practice run where the draft appears convincing but the source is missing a key detail. The question is whether they have enough information and time to make a real decision.</p>
+<p>In the recording I also discuss digitally altered real estate photos. The California Department of Real Estate explains that covered advertising requires disclosure and access to the original image. For listing workflows check the applicable MLS instructions, too. <a href="https://www.dre.ca.gov/Newsroom/DRE_Updates/2026_05_06_EOY_Bill_Summaries_2025.html">California DRE’s summary</a> · <a href="https://kb.crmls.org/knowledgebase/digitally-altered-image-guidance-faqs/">CRMLS guidance</a>.</p>
+<p>For the next demo, bring one fictional customer question and ask the vendor to run it twice, once with a complete source and once with a missing fact. See what your team would have to do the next morning. <a href="/blog/2026-315-how-to-keep-human-review-in-an-ai-workflow/">Get the human review checklist</a>.</p>
+
+</article></main>
+<footer><p>Connor with Honor · <a href="/blog/">Read the archive</a></p></footer>
+</body></html>
