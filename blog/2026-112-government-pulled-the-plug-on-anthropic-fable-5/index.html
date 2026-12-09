@@ -72,20 +72,121 @@ a.inline{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(255
 @media(max-width:768px){.nav-links{display:none}.pillar-links{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Article","headline":"The Government Pulled the Plug on Anthropic Fable 5","author":{"@type":"Person","name":"Connor MacIvor","url":"https://connorwithhonor.com","sameAs":["https://santaclaritaai.com","https://thelastaddiction.com"]},"datePublished":"2026-06-13","dateModified":"2026-06-13","publisher":{"@type":"Organization","name":"Connor with Honor","url":"https://connorwithhonor.com"},"image":"https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/og.png","mainEntityOfPage":"https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/","description":"Three days after launch, the US government ordered Anthropic to disable Claude Fable 5 and Mythos 5 worldwide. A plain-English breakdown of what happened and the single-vendor risk it exposed."},
-{"@type":"VideoObject","name":"The Government Pulled the Plug on Anthropic Fable 5","description":"Connor breaks down the US government export-control order that forced Anthropic to disable Claude Fable 5 and Mythos 5 worldwide, the jailbreak that triggered it, and what it means for businesses built on one AI vendor.","thumbnailUrl":"https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/og.png","uploadDate":"2026-06-13T08:00:00-07:00","embedUrl":"https://www.youtube.com/embed/MZw0HjklEIo","contentUrl":"https://youtu.be/MZw0HjklEIo"},
-{"@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Home","item":"https://connorwithhonor.com/"},
-{"@type":"ListItem","position":2,"name":"Blog","item":"https://connorwithhonor.com/blog/"},
-{"@type":"ListItem","position":3,"name":"The Government Pulled the Plug on Anthropic Fable 5","item":"https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/"}]},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What happened to Claude Fable 5 and Mythos 5?","acceptedAnswer":{"@type":"Answer","text":"On June 12, 2026, the US government issued an export-control directive ordering Anthropic to suspend all access to Fable 5 and Mythos 5 by any foreign national, inside or outside the country. Because Anthropic cannot filter users by nationality at the model level, it had to disable both models for every customer worldwide that night. Anthropic's other models were not affected."}},
-{"@type":"Question","name":"Why did the government shut down Fable 5?","acceptedAnswer":{"@type":"Answer","text":"The government cited national security authority and a concern about a method to jailbreak the model. Anthropic says the directive appears to rest on a narrow, non-universal jailbreak that asked the model to read a codebase and surface known software flaws, capability Anthropic argues is already available in other public models like OpenAI's GPT-5.5. Anthropic called the action a misunderstanding."}},
-{"@type":"Question","name":"How long was Fable 5 actually live?","acceptedAnswer":{"@type":"Answer","text":"About three days. Anthropic launched Fable 5 on June 9, 2026, a researcher published a jailbreak around June 11, the government order arrived June 12 at 5:21 PM Eastern, and the models were disabled that evening. It is one of the shortest-lived flagship AI products in history."}},
-{"@type":"Question","name":"Does this mean my Claude account stopped working?","acceptedAnswer":{"@type":"Answer","text":"No. Only Fable 5 and Mythos 5 were suspended. All other Anthropic models, including the standard Claude models most people and businesses use, continue to work normally."}},
-{"@type":"Question","name":"What is the real lesson for a business owner?","acceptedAnswer":{"@type":"Answer","text":"If a single government order can disable a frontier model worldwide in one day, then any business built entirely on one AI vendor just learned its tools can vanish by decree. The practical move is to avoid single-vendor lock-in, own your core systems and data, and know your fallback before you need it."}},
-{"@type":"Question","name":"Should I still build my business on AI after this?","acceptedAnswer":{"@type":"Answer","text":"Yes, but build it on systems you control rather than renting your entire stack from one provider. AI is still the biggest leverage available to a small business. The Fable 5 shutdown is an argument for owning your infrastructure and keeping vendor options open, not for sitting on the sidelines."}}]}]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "The Government Pulled the Plug on Anthropic Fable 5",
+      "author": {
+        "@id": "https://connorwithhonor.com/#connor",
+        "@type": "Person",
+        "name": "Connor MacIvor",
+        "url": "https://connorwithhonor.com",
+        "sameAs": [
+          "https://santaclaritaai.com",
+          "https://thelastaddiction.com"
+        ]
+      },
+      "datePublished": "2026-06-13",
+      "dateModified": "2026-06-13",
+      "publisher": {
+        "@id": "https://connorwithhonor.com/#organization",
+        "@type": "Organization",
+        "name": "Connor with Honor",
+        "url": "https://connorwithhonor.com"
+      },
+      "image": "https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/og.png",
+      "mainEntityOfPage": "https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/",
+      "description": "Three days after launch, the US government ordered Anthropic to disable Claude Fable 5 and Mythos 5 worldwide. A plain-English breakdown of what happened and the single-vendor risk it exposed."
+    },
+    {
+      "@type": "VideoObject",
+      "name": "The Government Pulled the Plug on Anthropic Fable 5",
+      "description": "Connor breaks down the US government export-control order that forced Anthropic to disable Claude Fable 5 and Mythos 5 worldwide, the jailbreak that triggered it, and what it means for businesses built on one AI vendor.",
+      "thumbnailUrl": "https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/og.png",
+      "uploadDate": "2026-06-13T08:00:00-07:00",
+      "embedUrl": "https://www.youtube.com/embed/MZw0HjklEIo",
+      "contentUrl": "https://youtu.be/MZw0HjklEIo"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://connorwithhonor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://connorwithhonor.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Government Pulled the Plug on Anthropic Fable 5",
+          "item": "https://connorwithhonor.com/blog/2026-112-government-pulled-the-plug-on-anthropic-fable-5/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happened to Claude Fable 5 and Mythos 5?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On June 12, 2026, the US government issued an export-control directive ordering Anthropic to suspend all access to Fable 5 and Mythos 5 by any foreign national, inside or outside the country. Because Anthropic cannot filter users by nationality at the model level, it had to disable both models for every customer worldwide that night. Anthropic's other models were not affected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did the government shut down Fable 5?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The government cited national security authority and a concern about a method to jailbreak the model. Anthropic says the directive appears to rest on a narrow, non-universal jailbreak that asked the model to read a codebase and surface known software flaws, capability Anthropic argues is already available in other public models like OpenAI's GPT-5.5. Anthropic called the action a misunderstanding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long was Fable 5 actually live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About three days. Anthropic launched Fable 5 on June 9, 2026, a researcher published a jailbreak around June 11, the government order arrived June 12 at 5:21 PM Eastern, and the models were disabled that evening. It is one of the shortest-lived flagship AI products in history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this mean my Claude account stopped working?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only Fable 5 and Mythos 5 were suspended. All other Anthropic models, including the standard Claude models most people and businesses use, continue to work normally."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the real lesson for a business owner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a single government order can disable a frontier model worldwide in one day, then any business built entirely on one AI vendor just learned its tools can vanish by decree. The practical move is to avoid single-vendor lock-in, own your core systems and data, and know your fallback before you need it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I still build my business on AI after this?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but build it on systems you control rather than renting your entire stack from one provider. AI is still the biggest leverage available to a small business. The Fable 5 shutdown is an argument for owning your infrastructure and keeping vendor options open, not for sitting on the sidelines."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 <link rel="stylesheet" href="/css/blog-editorial.css"></head>
 <body>

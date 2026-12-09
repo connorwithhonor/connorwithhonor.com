@@ -96,21 +96,120 @@ footer{padding:3rem 2rem;border-top:1px solid rgba(0,229,255,0.08);text-align:ce
 @media(max-width:768px){.nav-links{display:none}.pillar-links{grid-template-columns:1fr}.stat-block .row{flex-direction:column;gap:.15rem}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"BlogPosting","@id":"https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/#article","headline":"AI Is Gangster. Whoever Gets Superintelligence First Takes Everything.","author":{"@id":"https://connorwithhonor.com/#connor"},"datePublished":"2026-08-12","dateModified":"2026-08-12","publisher":{"@type":"Organization","name":"Connor with Honor","url":"https://connorwithhonor.com"},"image":"https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/og.png","description":"What happens the day one company crosses into artificial superintelligence: the moat goes up and everybody else stops playing. Connor MacIvor breaks down AGI, ASI, RSI, regulation theater, and open source models in plain English.","mainEntityOfPage":"https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/"},
-{"@type":"Person","@id":"https://connorwithhonor.com/#connor","name":"Connor T. MacIvor","alternateName":"Connor with Honor","url":"https://connorwithhonor.com","jobTitle":"Retired LAPD Officer, Real Estate Broker Associate, AI Builder, Daily Download Host","identifier":{"@type":"PropertyValue","propertyID":"CalDRE","value":"01238257"},"telephone":"+16614001720","sameAs":["https://sellersonlyagent.com","https://honorelevate.com","https://thelastaddiction.com","https://connorwithhonorai.com","https://santaclaritaopenhouses.com","https://www.youtube.com/@ConnorMacIvor"]},
-{"@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Home","item":"https://connorwithhonor.com/"},
-{"@type":"ListItem","position":2,"name":"Blog","item":"https://connorwithhonor.com/blog/"},
-{"@type":"ListItem","position":3,"name":"AI Is Gangster. Whoever Gets Superintelligence First Takes Everything.","item":"https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/"}]},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What does winner takes all mean in the AI race?","acceptedAnswer":{"@type":"Answer","text":"It means the first group to reach artificial superintelligence may be able to build a moat that nobody else can cross. A system that is meaningfully smarter than every human in every field can be turned toward one job first: staying ahead. It improves itself, locks down the resources, and keeps every competitor permanently behind. Under that theory there is no second place. Not everybody agrees it plays out that way. The counter-argument is that intelligence is a jagged frontier where different labs lead in different areas, and any lead gets copied through distillation within months."}},
-{"@type":"Question","name":"What is the difference between AI, AGI, ASI, and RSI?","acceptedAnswer":{"@type":"Answer","text":"AI is what we have now: systems that are extremely capable but still pointed at tasks humans hand them. AGI, artificial general intelligence, is a system that matches or beats humans across essentially every domain rather than a narrow set. ASI, artificial superintelligence, is a system meaningfully beyond all human intelligence combined. RSI, recursive self-improvement, is the engine underneath all of it: the system evaluates itself, rewrites its own code to be better, deploys that version, then repeats. RSI running cleanly and without human checkpoints is the bridge from AGI to ASI."}},
-{"@type":"Question","name":"Why do AI companies ask the government to regulate them?","acceptedAnswer":{"@type":"Answer","text":"Publicly the reason given is safety. There is a second reading worth holding alongside it. Asking for regulation costs a large lab almost nothing when it believes the regulation will not arrive, and it buys three things: it signals the technology is powerful enough to be feared, it positions the company as the responsible adult, and any rules that do land tend to burden smaller competitors and open source projects more than the incumbent who already has lawyers and compliance staff. Judge the labs by what they build and ship, not by what they say in interviews."}},
-{"@type":"Question","name":"Is it safer to run an open source AI model on your own computer?","acceptedAnswer":{"@type":"Answer","text":"For privacy, generally yes. A model running locally on your own laptop or server does not send your prompts to a company that can log, review, or train on them. That is the whole appeal for businesses handling client data. The tradeoffs are real: you get less raw capability than the largest hosted frontier models, you handle your own setup and updates, and the safety guardrails are weaker or removable, which is exactly why governments are uneasy about them. Privacy risk drops. Misuse risk rises."}},
-{"@type":"Question","name":"Did China really simulate one billion AI agents?","acceptedAnswer":{"@type":"Answer","text":"Yes. A research team from Chinese institutions including the University of Science and Technology of China, Tsinghua University, and Fudan University published work on Light Society, an agent-based simulation framework that modeled over one billion LLM-driven agents with personalities, memories, beliefs, and goals. That is roughly a hundred times larger than prior simulations, which topped out near ten million agents. In about fourteen hours of runtime, roughly four million agents ended up sent to re-education camps. That was emergent behavior from the social dynamics of the simulation, not something the researchers coded in."}}
-]}
-]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/#article",
+      "headline": "AI Is Gangster. Whoever Gets Superintelligence First Takes Everything.",
+      "author": {
+        "@id": "https://connorwithhonor.com/#connor"
+      },
+      "datePublished": "2026-08-12",
+      "dateModified": "2026-08-12",
+      "publisher": {
+        "@id": "https://connorwithhonor.com/#organization",
+        "@type": "Organization",
+        "name": "Connor with Honor",
+        "url": "https://connorwithhonor.com"
+      },
+      "image": "https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/og.png",
+      "description": "What happens the day one company crosses into artificial superintelligence: the moat goes up and everybody else stops playing. Connor MacIvor breaks down AGI, ASI, RSI, regulation theater, and open source models in plain English.",
+      "mainEntityOfPage": "https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://connorwithhonor.com/#connor",
+      "name": "Connor T. MacIvor",
+      "alternateName": "Connor with Honor",
+      "url": "https://connorwithhonor.com",
+      "jobTitle": "Retired LAPD Officer, Real Estate Broker Associate, AI Builder, Daily Download Host",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "CalDRE",
+        "value": "01238257"
+      },
+      "telephone": "+16614001720",
+      "sameAs": [
+        "https://sellersonlyagent.com",
+        "https://honorelevate.com",
+        "https://thelastaddiction.com",
+        "https://connorwithhonorai.com",
+        "https://santaclaritaopenhouses.com",
+        "https://www.youtube.com/@ConnorMacIvor"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://connorwithhonor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://connorwithhonor.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Is Gangster. Whoever Gets Superintelligence First Takes Everything.",
+          "item": "https://connorwithhonor.com/blog/2026-153-what-happens-when-one-ai-company-gets-superintelligence-first-the-moat/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does winner takes all mean in the AI race?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It means the first group to reach artificial superintelligence may be able to build a moat that nobody else can cross. A system that is meaningfully smarter than every human in every field can be turned toward one job first: staying ahead. It improves itself, locks down the resources, and keeps every competitor permanently behind. Under that theory there is no second place. Not everybody agrees it plays out that way. The counter-argument is that intelligence is a jagged frontier where different labs lead in different areas, and any lead gets copied through distillation within months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between AI, AGI, ASI, and RSI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI is what we have now: systems that are extremely capable but still pointed at tasks humans hand them. AGI, artificial general intelligence, is a system that matches or beats humans across essentially every domain rather than a narrow set. ASI, artificial superintelligence, is a system meaningfully beyond all human intelligence combined. RSI, recursive self-improvement, is the engine underneath all of it: the system evaluates itself, rewrites its own code to be better, deploys that version, then repeats. RSI running cleanly and without human checkpoints is the bridge from AGI to ASI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do AI companies ask the government to regulate them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publicly the reason given is safety. There is a second reading worth holding alongside it. Asking for regulation costs a large lab almost nothing when it believes the regulation will not arrive, and it buys three things: it signals the technology is powerful enough to be feared, it positions the company as the responsible adult, and any rules that do land tend to burden smaller competitors and open source projects more than the incumbent who already has lawyers and compliance staff. Judge the labs by what they build and ship, not by what they say in interviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safer to run an open source AI model on your own computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For privacy, generally yes. A model running locally on your own laptop or server does not send your prompts to a company that can log, review, or train on them. That is the whole appeal for businesses handling client data. The tradeoffs are real: you get less raw capability than the largest hosted frontier models, you handle your own setup and updates, and the safety guardrails are weaker or removable, which is exactly why governments are uneasy about them. Privacy risk drops. Misuse risk rises."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Did China really simulate one billion AI agents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A research team from Chinese institutions including the University of Science and Technology of China, Tsinghua University, and Fudan University published work on Light Society, an agent-based simulation framework that modeled over one billion LLM-driven agents with personalities, memories, beliefs, and goals. That is roughly a hundred times larger than prior simulations, which topped out near ten million agents. In about fourteen hours of runtime, roughly four million agents ended up sent to re-education camps. That was emergent behavior from the social dynamics of the simulation, not something the researchers coded in."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>

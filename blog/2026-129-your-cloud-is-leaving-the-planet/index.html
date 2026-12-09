@@ -80,18 +80,104 @@ footer{padding:3rem 2rem;border-top:1px solid rgba(0,229,255,0.08);text-align:ce
 @media(max-width:768px){.nav-links{display:none}.pillar-links{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Article","headline":"Your Cloud Is Leaving the Planet","author":{"@type":"Person","name":"Connor MacIvor","url":"https://connorwithhonor.com","sameAs":["https://sellersonlyagent.com","https://honorelevate.com","https://thelastaddiction.com"]},"datePublished":"2026-06-30","dateModified":"2026-06-30","publisher":{"@type":"Person","name":"Connor MacIvor"},"image":"https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/og.png","description":"There is reportedly a working data center on the Moon right now, holding disaster recovery records for eight governments. The cloud is climbing off Earth to find power for AI. A working agent's plain read, plus the one backup rule your family can use tonight.","mainEntityOfPage":"https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/"},
-{"@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Home","item":"https://connorwithhonor.com/"},
-{"@type":"ListItem","position":2,"name":"Blog","item":"https://connorwithhonor.com/blog/"},
-{"@type":"ListItem","position":3,"name":"Your Cloud Is Leaving the Planet","item":"https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/"}]},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Is there really a working computer on the Moon right now?","acceptedAnswer":{"@type":"Answer","text":"According to the reporting in my source feed, yes. A small company put a working data center, real storage and compute, on a lander that reached the lunar surface, and the machine kept running and talking back to Earth even after the landing went badly and the craft tipped on its side. A newer mission reportedly carried the most storage ever sent to the Moon, around eight terabytes of solid state drives, and it is holding disaster recovery copies for several governments. This is early-stage and the details come from a third-party feed, but the direction is clear: data centers, the buildings full of computers that run your digital life, are starting to leave the planet."}},
-{"@type":"Question","name":"Why would anyone put a data center in space?","acceptedAnswer":{"@type":"Answer","text":"Two reasons, and both come back to AI. First, power. The AI everyone uses runs on enormous amounts of electricity, and demand is growing faster than power companies on the ground can keep up with, which is why communities are fighting over new data centers. In orbit the sun never sets, so solar runs around the clock, and space is brutally cold, which is exactly what you want for computers that overheat. Second, room. Building these machines on the ground takes land, water, and an electric grid that is already stretched. Space sidesteps the whole fight. For the companies building the future of AI, the math is starting to point up instead of out."}},
-{"@type":"Question","name":"What does a data center on the Moon have to do with my family?","acceptedAnswer":{"@type":"Answer","text":"It is the same rule you already half-know, taken to the extreme: distance is safety. The reason a government would put a copy of its records on the Moon is that nothing on Earth can reach it, so no fire, flood, or storm can take it. Your family does not need the Moon. You need one rule applied tonight. A backup that sits in the same house as the thing it is backing up is not really a backup, because the same fire or flood or burglar takes both. A second copy somewhere else, a cloud account or a drive at a relative's house in another town, is the whole idea. If your only copy of something you love is in one place, you do not really have it yet."}},
-{"@type":"Question","name":"Will space-based computing ever reach regular people, or just giant companies?","acceptedAnswer":{"@type":"Answer","text":"For now it serves governments and giant corporations, because they are the only ones who can afford the launch. But that is the same starting line every technology in your pocket once stood on. The first cell phones cost as much as a car and lived in briefcases. The first computers filled rooms and belonged to governments and universities. The internet was a research and military project before it was how your grandmother video calls you. The pattern is always the same: it starts at the top and rolls downhill. The people who understand it early are the ones who are not blindsided when it shows up at the bottom, and the question is whether regular people get a seat when it arrives or just get a bill."}},
-{"@type":"Question","name":"What is the simplest thing I should actually do this week?","acceptedAnswer":{"@type":"Answer","text":"Make a second copy of the things you cannot replace, and put it somewhere far from the first copy. The photos, the videos where a parent still sounds like themselves, the records that run your financial life. A cloud account costs about the price of a couple of coffees a month, and a drive at a relative's house costs nothing but the trip. Then pay attention to where AI is going, not just what it does today, because where it is going decides who pays and who profits. You do not have to chase a space stock. You just have to stop being surprised."}}]}]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Your Cloud Is Leaving the Planet",
+      "author": {
+        "@id": "https://connorwithhonor.com/#connor",
+        "@type": "Person",
+        "name": "Connor MacIvor",
+        "url": "https://connorwithhonor.com",
+        "sameAs": [
+          "https://sellersonlyagent.com",
+          "https://honorelevate.com",
+          "https://thelastaddiction.com"
+        ]
+      },
+      "datePublished": "2026-06-30",
+      "dateModified": "2026-06-30",
+      "publisher": {
+        "@id": "https://connorwithhonor.com/#connor",
+        "@type": "Person",
+        "name": "Connor MacIvor"
+      },
+      "image": "https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/og.png",
+      "description": "There is reportedly a working data center on the Moon right now, holding disaster recovery records for eight governments. The cloud is climbing off Earth to find power for AI. A working agent's plain read, plus the one backup rule your family can use tonight.",
+      "mainEntityOfPage": "https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://connorwithhonor.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://connorwithhonor.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Your Cloud Is Leaving the Planet",
+          "item": "https://connorwithhonor.com/blog/2026-129-your-cloud-is-leaving-the-planet/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there really a working computer on the Moon right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "According to the reporting in my source feed, yes. A small company put a working data center, real storage and compute, on a lander that reached the lunar surface, and the machine kept running and talking back to Earth even after the landing went badly and the craft tipped on its side. A newer mission reportedly carried the most storage ever sent to the Moon, around eight terabytes of solid state drives, and it is holding disaster recovery copies for several governments. This is early-stage and the details come from a third-party feed, but the direction is clear: data centers, the buildings full of computers that run your digital life, are starting to leave the planet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why would anyone put a data center in space?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two reasons, and both come back to AI. First, power. The AI everyone uses runs on enormous amounts of electricity, and demand is growing faster than power companies on the ground can keep up with, which is why communities are fighting over new data centers. In orbit the sun never sets, so solar runs around the clock, and space is brutally cold, which is exactly what you want for computers that overheat. Second, room. Building these machines on the ground takes land, water, and an electric grid that is already stretched. Space sidesteps the whole fight. For the companies building the future of AI, the math is starting to point up instead of out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a data center on the Moon have to do with my family?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the same rule you already half-know, taken to the extreme: distance is safety. The reason a government would put a copy of its records on the Moon is that nothing on Earth can reach it, so no fire, flood, or storm can take it. Your family does not need the Moon. You need one rule applied tonight. A backup that sits in the same house as the thing it is backing up is not really a backup, because the same fire or flood or burglar takes both. A second copy somewhere else, a cloud account or a drive at a relative's house in another town, is the whole idea. If your only copy of something you love is in one place, you do not really have it yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will space-based computing ever reach regular people, or just giant companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For now it serves governments and giant corporations, because they are the only ones who can afford the launch. But that is the same starting line every technology in your pocket once stood on. The first cell phones cost as much as a car and lived in briefcases. The first computers filled rooms and belonged to governments and universities. The internet was a research and military project before it was how your grandmother video calls you. The pattern is always the same: it starts at the top and rolls downhill. The people who understand it early are the ones who are not blindsided when it shows up at the bottom, and the question is whether regular people get a seat when it arrives or just get a bill."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the simplest thing I should actually do this week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Make a second copy of the things you cannot replace, and put it somewhere far from the first copy. The photos, the videos where a parent still sounds like themselves, the records that run your financial life. A cloud account costs about the price of a couple of coffees a month, and a drive at a relative's house costs nothing but the trip. Then pay attention to where AI is going, not just what it does today, because where it is going decides who pays and who profits. You do not have to chase a space stock. You just have to stop being surprised."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
 <link rel="stylesheet" href="/css/blog-editorial.css"></head>
 <body>
