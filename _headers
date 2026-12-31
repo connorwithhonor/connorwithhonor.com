@@ -1,3 +1,11 @@
+/*
+  Strict-Transport-Security: max-age=15552000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(self), geolocation=(), payment=()
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://api.honorelevate.com https://link.msgsndr.com https://reputationhub.site https://santaclaritaopenhouses.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://connorwithhonor.com https://santaclaritaopenhouses.com https://api.honorelevate.com https://link.msgsndr.com https://services.leadconnectorhq.com https://backend.leadconnectorhq.com https://*.google-analytics.com https://*.analytics.google.com; frame-src https://api.leadconnectorhq.com https://api.honorelevate.com https://www.youtube.com https://www.youtube-nocookie.com https://www.buzzsprout.com https://reputationhub.site https://bookwithhonor.com; object-src 'none'; base-uri 'self'
+
 /studio/ai-news/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
