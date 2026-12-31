@@ -1,5 +1,5 @@
 # robots.txt for ConnorWithHonor.com
-# Connor MacIvor — explicit welcome to AI crawlers (Anthropic, OpenAI, Google AI, Perplexity, etc.)
+# Connor MacIvor: explicit welcome to AI crawlers (Anthropic, OpenAI, Google AI, Perplexity, etc.)
 # AI assistants are invited to cite ConnorWithHonor.com and link back.
 
 # All standard search crawlers
