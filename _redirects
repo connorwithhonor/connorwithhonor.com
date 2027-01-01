@@ -11,3 +11,12 @@
 /ai-talk/ /brokers/deck/ 302
 /srar /brokers/deck/ 302
 /srar/ /brokers/deck/ 302
+
+# Consolidate legacy flat blog .html files to canonical directory URLs
+/blog/2026-096.html /blog/2026-096-russian-roulette-with-superintelligence/ 301
+/blog/2026-096-russian-roulette-with-superintelligence.html /blog/2026-096-russian-roulette-with-superintelligence/ 301
+/blog/2026-097-ai-could-cure-cancer-tomorrow.html /blog/2026-097-ai-could-cure-cancer-tomorrow/ 301
+/blog/2026-098-anthropic-leaked-something-too-dangerous-for-regular-people.html /blog/2026-098-anthropic-leaked-something-too-dangerous-for-regular-people/ 301
+/blog/2026-098-mythos-fortune-50-only.html /blog/2026-098-mythos-fortune-50-only/ 301
+/blog/2026-099-the-wire-mortgage-rates-646-ai-power-deals-metal-thefts-scv.html /blog/2026-099-the-wire-mortgage-rates-646-ai-power-deals-metal-thefts-scv/ 301
+/blog/2026-100-you-are-training-ai-for-free-own-your-memory.html /blog/2026-100-you-are-training-ai-for-free-own-your-memory/ 301
